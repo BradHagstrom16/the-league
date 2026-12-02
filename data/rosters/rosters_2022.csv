@@ -6,7 +6,7 @@ season,roster_id,manager,team_name,player_id,player_name,position,nfl_team,slot
 2022,1,bgreenblatt,Taylor Park Boys,4881,Lamar Jackson,QB,BAL,bench
 2022,1,bgreenblatt,Taylor Park Boys,503,Graham Gano,K,,starter
 2022,1,bgreenblatt,Taylor Park Boys,5848,Marquise Brown,WR,,bench
-2022,1,bgreenblatt,Taylor Park Boys,6803,Brandon Aiyuk,WR,,bench
+2022,1,bgreenblatt,Taylor Park Boys,6803,Brandon Aiyuk,WR,WAS,bench
 2022,1,bgreenblatt,Taylor Park Boys,7523,Trevor Lawrence,QB,JAX,starter
 2022,1,bgreenblatt,Taylor Park Boys,7611,Rhamondre Stevenson,RB,NE,starter
 2022,1,bgreenblatt,Taylor Park Boys,8119,Jahan Dotson,WR,ATL,starter
@@ -27,10 +27,10 @@ season,roster_id,manager,team_name,player_id,player_name,position,nfl_team,slot
 2022,2,Erjohnson14,Dairy Sanders,5937,Diontae Johnson,WR,,bench
 2022,2,Erjohnson14,Dairy Sanders,6945,Antonio Gibson,RB,,bench
 2022,2,Erjohnson14,Dairy Sanders,7594,Chuba Hubbard,RB,CAR,bench
-2022,2,Erjohnson14,Dairy Sanders,8129,Dameon Pierce,RB,,bench
+2022,2,Erjohnson14,Dairy Sanders,8129,Dameon Pierce,RB,CHI,bench
 2022,2,Erjohnson14,Dairy Sanders,8144,Chris Olave,WR,NO,starter
 2022,2,Erjohnson14,Dairy Sanders,8151,Kenneth Walker III,RB,KC,starter
-2022,2,Erjohnson14,Dairy Sanders,96,Aaron Rodgers,QB,PIT,starter
+2022,2,Erjohnson14,Dairy Sanders,96,Aaron Rodgers,QB,,starter
 2022,2,Erjohnson14,Dairy Sanders,KC,Kansas City Chiefs,DEF,KC,starter
 2022,3,MaxSirianni,Tucker right in the pu$$y,1166,Kirk Cousins,QB,MIN,starter
 2022,3,MaxSirianni,Tucker right in the pu$$y,1264,Justin Tucker,K,KC,starter
@@ -49,7 +49,7 @@ season,roster_id,manager,team_name,player_id,player_name,position,nfl_team,slot
 2022,3,MaxSirianni,Tucker right in the pu$$y,CIN,Cincinnati Bengals,DEF,CIN,bench
 2022,3,MaxSirianni,Tucker right in the pu$$y,TB,Tampa Bay Buccaneers,DEF,TB,starter
 2022,4,jdrobny,Rather Be Lucky Than Good,1837,Jimmy Garoppolo,QB,,ir
-2022,4,jdrobny,Rather Be Lucky Than Good,2197,Brandin Cooks,WR,,bench
+2022,4,jdrobny,Rather Be Lucky Than Good,2197,Brandin Cooks,WR,SF,bench
 2022,4,jdrobny,Rather Be Lucky Than Good,3225,Tyler Boyd,WR,,bench
 2022,4,jdrobny,Rather Be Lucky Than Good,4018,Joe Mixon,RB,,starter
 2022,4,jdrobny,Rather Be Lucky Than Good,5012,Mark Andrews,TE,BAL,starter
@@ -73,7 +73,7 @@ season,roster_id,manager,team_name,player_id,player_name,position,nfl_team,slot
 2022,5,kaufmannc,Mar-a-lago Raiders ,4149,Jamaal Williams,RB,,bench
 2022,5,kaufmannc,Mar-a-lago Raiders ,4983,DJ Moore,WR,BUF,starter
 2022,5,kaufmannc,Mar-a-lago Raiders ,5185,Allen Lazard,WR,,bench
-2022,5,kaufmannc,Mar-a-lago Raiders ,5870,Daniel Jones,QB,,starter
+2022,5,kaufmannc,Mar-a-lago Raiders ,5870,Daniel Jones,QB,ATL,starter
 2022,5,kaufmannc,Mar-a-lago Raiders ,6845,Zack Moss,RB,,bench
 2022,5,kaufmannc,Mar-a-lago Raiders ,7543,Travis Etienne Jr.,RB,NO,starter
 2022,5,kaufmannc,Mar-a-lago Raiders ,7564,Ja'Marr Chase,WR,CIN,starter
@@ -89,7 +89,7 @@ season,roster_id,manager,team_name,player_id,player_name,position,nfl_team,slot
 2022,6,JSanDusky69,2 Girls 0 Kupps,4227,Harrison Butker,K,KC,starter
 2022,6,JSanDusky69,2 Girls 0 Kupps,515,Rob Gronkowski,TE,,bench
 2022,6,JSanDusky69,2 Girls 0 Kupps,5906,Dawson Knox,TE,BUF,starter
-2022,6,JSanDusky69,2 Girls 0 Kupps,6768,Tua Tagovailoa,QB,ATL,starter
+2022,6,JSanDusky69,2 Girls 0 Kupps,6768,Tua Tagovailoa,QB,,starter
 2022,6,JSanDusky69,2 Girls 0 Kupps,6783,Jerry Jeudy,WR,CLE,starter
 2022,6,JSanDusky69,2 Girls 0 Kupps,6824,Donovan Peoples-Jones,WR,,bench
 2022,6,JSanDusky69,2 Girls 0 Kupps,6886,Chase Claypool,WR,,bench
@@ -155,7 +155,7 @@ season,roster_id,manager,team_name,player_id,player_name,position,nfl_team,slot
 2022,10,cc5597,The Bengalphin Boys,6770,Joe Burrow,QB,CIN,starter
 2022,10,cc5597,The Bengalphin Boys,6801,Tee Higgins,WR,CIN,starter
 2022,10,cc5597,The Bengalphin Boys,6806,J.K. Dobbins,RB,DEN,bench
-2022,10,cc5597,The Bengalphin Boys,6828,AJ Dillon,RB,CAR,bench
+2022,10,cc5597,The Bengalphin Boys,6828,AJ Dillon,RB,,bench
 2022,10,cc5597,The Bengalphin Boys,7526,Jaylen Waddle,WR,DEN,starter
 2022,10,cc5597,The Bengalphin Boys,7600,Pat Freiermuth,TE,PIT,starter
 2022,10,cc5597,The Bengalphin Boys,8123,Hassan Haskins,RB,CLE,bench

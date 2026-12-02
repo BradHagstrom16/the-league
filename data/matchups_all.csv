@@ -967,24 +967,24 @@ season,week,roster_id,manager,team_name,points,opponent_roster_id,opponent_manag
 2026,11,4,jdrobny,Stick em up,113.06,5,charliekaufmann,149.5,L,False
 2026,11,5,charliekaufmann,Clownin’ Around,149.5,4,jdrobny,113.06,W,False
 2026,11,6,JSanDusky69,The Stanky Knee,144.94,9,brockhusk,142.98,W,False
-2026,11,7,KingTowsk,FireBlashill FireDavidson,118.43,12,akepple9,129.51,L,False
+2026,11,7,KingTowsk,FireBlashill FireDavidson,118.43,12,akepple9,129.76,L,False
 2026,11,8,TylerWicks,Don’t Stop Bo-lievin’,99.55,2,Erjohnson14,166.95,L,False
 2026,11,9,brockhusk,Just End The Season,142.98,6,JSanDusky69,144.94,L,False
 2026,11,10,cc5597,Keeper university,111.98,11,Jacktaco98,144.42,L,False
 2026,11,11,Jacktaco98,Young Stroud boys,144.42,10,cc5597,111.98,W,False
-2026,11,12,akepple9,Project Skrilla ,129.51,7,KingTowsk,118.43,W,False
-2026,12,1,bgreenblatt,Tuten & The Blowfish,0,8,TylerWicks,0,T,False
-2026,12,2,Erjohnson14,McJohnsons Johnson,0,12,akepple9,0,T,False
-2026,12,3,MaxSirianni,Maye you CeeDeez Nuts,0,4,jdrobny,0,T,False
-2026,12,4,jdrobny,Stick em up,0,3,MaxSirianni,0,T,False
-2026,12,5,charliekaufmann,Clownin’ Around,0,10,cc5597,0,T,False
-2026,12,6,JSanDusky69,The Stanky Knee,0,11,Jacktaco98,0,T,False
-2026,12,7,KingTowsk,FireBlashill FireDavidson,0,9,brockhusk,0,T,False
-2026,12,8,TylerWicks,Don’t Stop Bo-lievin’,0,1,bgreenblatt,0,T,False
-2026,12,9,brockhusk,Just End The Season,0,7,KingTowsk,0,T,False
-2026,12,10,cc5597,Keeper university,0,5,charliekaufmann,0,T,False
-2026,12,11,Jacktaco98,Young Stroud boys,0,6,JSanDusky69,0,T,False
-2026,12,12,akepple9,Project Skrilla ,0,2,Erjohnson14,0,T,False
+2026,11,12,akepple9,Project Skrilla ,129.76,7,KingTowsk,118.43,W,False
+2026,12,1,bgreenblatt,Tuten & The Blowfish,164.51,8,TylerWicks,107.38,W,False
+2026,12,2,Erjohnson14,McJohnsons Johnson,176.44,12,akepple9,118.65,W,False
+2026,12,3,MaxSirianni,Maye you CeeDeez Nuts,118.46,4,jdrobny,171.78,L,False
+2026,12,4,jdrobny,Stick em up,171.78,3,MaxSirianni,118.46,W,False
+2026,12,5,charliekaufmann,Clownin’ Around,120.99,10,cc5597,175.84,L,False
+2026,12,6,JSanDusky69,The Stanky Knee,145.28,11,Jacktaco98,146.96,L,False
+2026,12,7,KingTowsk,FireBlashill FireDavidson,148.06,9,brockhusk,151.61,L,False
+2026,12,8,TylerWicks,Don’t Stop Bo-lievin’,107.38,1,bgreenblatt,164.51,L,False
+2026,12,9,brockhusk,Just End The Season,151.61,7,KingTowsk,148.06,W,False
+2026,12,10,cc5597,Keeper university,175.84,5,charliekaufmann,120.99,W,False
+2026,12,11,Jacktaco98,Young Stroud boys,146.96,6,JSanDusky69,145.28,W,False
+2026,12,12,akepple9,Project Skrilla ,118.65,2,Erjohnson14,176.44,L,False
 2026,13,1,bgreenblatt,Tuten & The Blowfish,0,12,akepple9,0,T,False
 2026,13,2,Erjohnson14,McJohnsons Johnson,0,9,brockhusk,0,T,False
 2026,13,3,MaxSirianni,Maye you CeeDeez Nuts,0,8,TylerWicks,0,T,False

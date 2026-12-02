@@ -6,7 +6,7 @@ season,roster_id,manager,team_name,player_id,player_name,position,nfl_team,slot
 2025,1,bgreenblatt,Young and Beautiful ,12514,Emeka Egbuka,WR,TB,starter
 2025,1,bgreenblatt,Young and Beautiful ,12526,Tetairoa McMillan,WR,CAR,starter
 2025,1,bgreenblatt,Young and Beautiful ,3257,Jacoby Brissett,QB,BAL,starter
-2025,1,bgreenblatt,Young and Beautiful ,6803,Brandon Aiyuk,WR,,bench
+2025,1,bgreenblatt,Young and Beautiful ,6803,Brandon Aiyuk,WR,WAS,bench
 2025,1,bgreenblatt,Young and Beautiful ,7021,Rico Dowdle,RB,PIT,starter
 2025,1,bgreenblatt,Young and Beautiful ,7594,Chuba Hubbard,RB,CAR,bench
 2025,1,bgreenblatt,Young and Beautiful ,8112,Drake London,WR,ATL,starter
@@ -22,7 +22,7 @@ season,roster_id,manager,team_name,player_id,player_name,position,nfl_team,slot
 2025,2,Erjohnson14,The TrashMen,2449,Stefon Diggs,WR,WAS,starter
 2025,2,Erjohnson14,The TrashMen,3451,Ka'imi Fairbairn,K,HOU,starter
 2025,2,Erjohnson14,The TrashMen,5859,A.J. Brown,WR,NE,starter
-2025,2,Erjohnson14,The TrashMen,7049,Jauan Jennings,WR,MIN,bench
+2025,2,Erjohnson14,The TrashMen,7049,Jauan Jennings,WR,,bench
 2025,2,Erjohnson14,The TrashMen,7523,Trevor Lawrence,QB,JAX,starter
 2025,2,Erjohnson14,The TrashMen,7564,Ja'Marr Chase,WR,CIN,starter
 2025,2,Erjohnson14,The TrashMen,7588,Javonte Williams,RB,DAL,starter
@@ -77,7 +77,7 @@ season,roster_id,manager,team_name,player_id,player_name,position,nfl_team,slot
 2025,5,charliekaufmann,Clownin’ Around,7607,Michael Carter,RB,TEN,starter
 2025,5,charliekaufmann,Clownin’ Around,8110,Jake Ferguson,TE,DAL,bench
 2025,5,charliekaufmann,Clownin’ Around,8183,Brock Purdy,QB,SF,starter
-2025,5,charliekaufmann,Clownin’ Around,96,Aaron Rodgers,QB,PIT,bench
+2025,5,charliekaufmann,Clownin’ Around,96,Aaron Rodgers,QB,,bench
 2025,5,charliekaufmann,Clownin’ Around,9756,Jordan Addison,WR,MIN,bench
 2025,5,charliekaufmann,Clownin’ Around,LAR,Los Angeles Rams,DEF,LAR,bench
 2025,6,JSanDusky69,Manicures & Misery,11560,Caleb Williams,QB,CHI,starter
@@ -107,7 +107,7 @@ season,roster_id,manager,team_name,player_id,player_name,position,nfl_team,slot
 2025,7,KingTowsk,Aaron Yeo’s future team,1373,Geno Smith,QB,NYJ,starter
 2025,7,KingTowsk,Aaron Yeo’s future team,2747,Jason Myers,K,SEA,starter
 2025,7,KingTowsk,Aaron Yeo’s future team,331,Philip Rivers,QB,,bench
-2025,7,KingTowsk,Aaron Yeo’s future team,5870,Daniel Jones,QB,,ir
+2025,7,KingTowsk,Aaron Yeo’s future team,5870,Daniel Jones,QB,ATL,ir
 2025,7,KingTowsk,Aaron Yeo’s future team,6770,Joe Burrow,QB,CIN,starter
 2025,7,KingTowsk,Aaron Yeo’s future team,6786,CeeDee Lamb,WR,DAL,starter
 2025,7,KingTowsk,Aaron Yeo’s future team,8148,Jameson Williams,WR,DET,starter
