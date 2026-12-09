@@ -117,8 +117,8 @@
    "position": "RB",
    "round": 11,
    "overall_pick": 122,
-   "points": 251.8,
-   "surplus": 167.13
+   "points": 265.0,
+   "surplus": 173.81
   },
   {
    "season": 2023,
@@ -161,8 +161,8 @@
    "position": "WR",
    "round": 2,
    "overall_pick": 16,
-   "points": 276.1,
-   "surplus": 136.63
+   "points": 298.5,
+   "surplus": 147.03
   },
   {
    "season": 2025,
@@ -196,6 +196,17 @@
    "overall_pick": 21,
    "points": 308.5,
    "surplus": 131.82
+  },
+  {
+   "season": 2026,
+   "manager_user": "865793938542456832",
+   "name": "Beaut",
+   "player_name": "C.J. Stroud",
+   "position": "QB",
+   "round": 8,
+   "overall_pick": 92,
+   "points": 243.8,
+   "surplus": 131.25
   },
   {
    "season": 2024,
@@ -251,17 +262,6 @@
    "overall_pick": 114,
    "points": 229.78,
    "surplus": 126.3
-  },
-  {
-   "season": 2022,
-   "manager_user": "736803054736822272",
-   "name": "Wicko",
-   "player_name": "Tony Pollard",
-   "position": "RB",
-   "round": 8,
-   "overall_pick": 78,
-   "points": 224.8,
-   "surplus": 126.06
   }
  ],
  "busts": [
@@ -310,6 +310,17 @@
    "surplus": -163.01
   },
   {
+   "season": 2026,
+   "manager_user": "1136842855890366464",
+   "name": "Kep",
+   "player_name": "Lamar Jackson",
+   "position": "QB",
+   "round": 1,
+   "overall_pick": 6,
+   "points": 80.08,
+   "surplus": -152.69
+  },
+  {
    "season": 2025,
    "manager_user": "735974647736213504",
    "name": "Towsk",
@@ -319,17 +330,6 @@
    "overall_pick": 18,
    "points": 58.1,
    "surplus": -149.28
-  },
-  {
-   "season": 2026,
-   "manager_user": "1136842855890366464",
-   "name": "Kep",
-   "player_name": "Lamar Jackson",
-   "position": "QB",
-   "round": 1,
-   "overall_pick": 6,
-   "points": 80.08,
-   "surplus": -139.06
   },
   {
    "season": 2022,
@@ -365,6 +365,17 @@
    "surplus": -132.35
   },
   {
+   "season": 2026,
+   "manager_user": "735974647736213504",
+   "name": "Towsk",
+   "player_name": "A.J. Brown",
+   "position": "WR",
+   "round": 2,
+   "overall_pick": 24,
+   "points": 22.8,
+   "surplus": -128.67
+  },
+  {
    "season": 2025,
    "manager_user": "736744257179770880",
    "name": "Drobny",
@@ -387,6 +398,17 @@
    "surplus": -127.13
   },
   {
+   "season": 2026,
+   "manager_user": "716698629934481408",
+   "name": "Chuck",
+   "player_name": "De'Von Achane",
+   "position": "RB",
+   "round": 2,
+   "overall_pick": 17,
+   "points": 24.6,
+   "surplus": -126.88
+  },
+  {
    "season": 2021,
    "manager_user": "736803054736822272",
    "name": "Wicko",
@@ -407,28 +429,6 @@
    "overall_pick": 49,
    "points": 16.0,
    "surplus": -125.82
-  },
-  {
-   "season": 2021,
-   "manager_user": "475399371639222272",
-   "name": "Clem",
-   "player_name": "Gus Edwards",
-   "position": "RB",
-   "round": 7,
-   "overall_pick": 66,
-   "points": 0.0,
-   "surplus": -125.05
-  },
-  {
-   "season": 2021,
-   "manager_user": "736803054736822272",
-   "name": "Wicko",
-   "player_name": "Julio Jones",
-   "position": "WR",
-   "round": 5,
-   "overall_pick": 47,
-   "points": 54.6,
-   "surplus": -122.34
   }
  ],
  "steals_by_manager": {
@@ -441,8 +441,19 @@
     "position": "RB",
     "round": 5,
     "overall_pick": 54,
-    "points": 208.3,
-    "surplus": 81.09
+    "points": 229.1,
+    "surplus": 97.72
+   },
+   {
+    "season": 2026,
+    "manager_user": "1136842855890366464",
+    "name": "Kep",
+    "player_name": "Isaiah Likely",
+    "position": "TE",
+    "round": 10,
+    "overall_pick": 115,
+    "points": 183.7,
+    "surplus": 81.11
    },
    {
     "season": 2026,
@@ -453,7 +464,7 @@
     "round": 12,
     "overall_pick": 139,
     "points": 154.64,
-    "surplus": 78.5
+    "surplus": 74.04
    },
    {
     "season": 2025,
@@ -476,17 +487,6 @@
     "overall_pick": 67,
     "points": 186.8,
     "surplus": 71.08
-   },
-   {
-    "season": 2026,
-    "manager_user": "1136842855890366464",
-    "name": "Kep",
-    "player_name": "Isaiah Likely",
-    "position": "TE",
-    "round": 10,
-    "overall_pick": 115,
-    "points": 165.0,
-    "surplus": 70.98
    }
   ],
   "475399371639222272": [
@@ -555,8 +555,8 @@
     "position": "RB",
     "round": 11,
     "overall_pick": 122,
-    "points": 251.8,
-    "surplus": 167.13
+    "points": 265.0,
+    "surplus": 173.81
    },
    {
     "season": 2024,
@@ -570,6 +570,17 @@
     "surplus": 133.14
    },
    {
+    "season": 2026,
+    "manager_user": "608781531883859968",
+    "name": "Benny G",
+    "player_name": "Jahmyr Gibbs",
+    "position": "RB",
+    "round": 1,
+    "overall_pick": 2,
+    "points": 357.9,
+    "surplus": 125.13
+   },
+   {
     "season": 2023,
     "manager_user": "608781531883859968",
     "name": "Benny G",
@@ -579,17 +590,6 @@
     "overall_pick": 28,
     "points": 280.86,
     "surplus": 122.27
-   },
-   {
-    "season": 2026,
-    "manager_user": "608781531883859968",
-    "name": "Benny G",
-    "player_name": "Jahmyr Gibbs",
-    "position": "RB",
-    "round": 1,
-    "overall_pick": 2,
-    "points": 334.4,
-    "surplus": 115.26
    },
    {
     "season": 2021,
@@ -623,8 +623,8 @@
     "position": "QB",
     "round": 3,
     "overall_pick": 27,
-    "points": 266.3,
-    "surplus": 113.51
+    "points": 275.12,
+    "surplus": 119.24
    },
    {
     "season": 2024,
@@ -684,6 +684,17 @@
     "surplus": 105.22
    },
    {
+    "season": 2026,
+    "manager_user": "716698629934481408",
+    "name": "Chuck",
+    "player_name": "Brock Purdy",
+    "position": "QB",
+    "round": 4,
+    "overall_pick": 41,
+    "points": 258.98,
+    "surplus": 88.54
+   },
+   {
     "season": 2022,
     "manager_user": "716698629934481408",
     "name": "Chuck",
@@ -704,17 +715,6 @@
     "overall_pick": 161,
     "points": 136.0,
     "surplus": 77.12
-   },
-   {
-    "season": 2026,
-    "manager_user": "716698629934481408",
-    "name": "Chuck",
-    "player_name": "Brock Purdy",
-    "position": "QB",
-    "round": 4,
-    "overall_pick": 41,
-    "points": 230.16,
-    "surplus": 74.84
    }
   ],
   "735974647736213504": [
@@ -877,15 +877,15 @@
     "surplus": 84.43
    },
    {
-    "season": 2026,
+    "season": 2022,
     "manager_user": "736740647758938112",
     "name": "BJ",
-    "player_name": "Jonathan Taylor",
+    "player_name": "Rhamondre Stevenson",
     "position": "RB",
-    "round": 2,
-    "overall_pick": 14,
-    "points": 205.0,
-    "surplus": 65.53
+    "round": 11,
+    "overall_pick": 106,
+    "points": 180.1,
+    "surplus": 63.63
    }
   ],
   "736744257179770880": [
@@ -991,15 +991,15 @@
     "surplus": 111.6
    },
    {
-    "season": 2025,
+    "season": 2026,
     "manager_user": "736803054736822272",
     "name": "Wicko",
-    "player_name": "Christian McCaffrey",
-    "position": "RB",
-    "round": 1,
-    "overall_pick": 12,
-    "points": 327.5,
-    "surplus": 106.03
+    "player_name": "Matthew Golden",
+    "position": "WR",
+    "round": 10,
+    "overall_pick": 114,
+    "points": 208.9,
+    "surplus": 106.31
    }
   ],
   "737091087440674816": [
@@ -1011,8 +1011,8 @@
     "position": "WR",
     "round": 2,
     "overall_pick": 16,
-    "points": 276.1,
-    "surplus": 136.63
+    "points": 298.5,
+    "surplus": 147.03
    },
    {
     "season": 2025,
@@ -1068,8 +1068,19 @@
     "position": "QB",
     "round": 8,
     "overall_pick": 92,
-    "points": 231.48,
-    "surplus": 125.6
+    "points": 243.8,
+    "surplus": 131.25
+   },
+   {
+    "season": 2026,
+    "manager_user": "865793938542456832",
+    "name": "Beaut",
+    "player_name": "Bryce Young",
+    "position": "QB",
+    "round": 10,
+    "overall_pick": 116,
+    "points": 214.5,
+    "surplus": 111.91
    },
    {
     "season": 2026,
@@ -1080,18 +1091,7 @@
     "round": 14,
     "overall_pick": 164,
     "points": 170.4,
-    "surplus": 101.63
-   },
-   {
-    "season": 2026,
-    "manager_user": "865793938542456832",
-    "name": "Beaut",
-    "player_name": "Bryce Young",
-    "position": "QB",
-    "round": 10,
-    "overall_pick": 116,
-    "points": 194.3,
-    "surplus": 100.28
+    "surplus": 98.66
    },
    {
     "season": 2025,
@@ -1128,7 +1128,7 @@
     "round": 1,
     "overall_pick": 6,
     "points": 80.08,
-    "surplus": -139.06
+    "surplus": -152.69
    },
    {
     "season": 2025,
@@ -1145,34 +1145,34 @@
     "season": 2026,
     "manager_user": "1136842855890366464",
     "name": "Kep",
-    "player_name": "Kyle Monangai",
-    "position": "RB",
-    "round": 8,
-    "overall_pick": 91,
-    "points": 79.5,
-    "surplus": -26.38
-   },
-   {
-    "season": 2026,
-    "manager_user": "1136842855890366464",
-    "name": "Kep",
     "player_name": "Omarion Hampton",
     "position": "RB",
     "round": 2,
     "overall_pick": 19,
-    "points": 115.9,
-    "surplus": -23.57
+    "points": 120.8,
+    "surplus": -30.67
    },
    {
     "season": 2026,
     "manager_user": "1136842855890366464",
     "name": "Kep",
-    "player_name": "Drake London",
-    "position": "WR",
-    "round": 4,
-    "overall_pick": 43,
-    "points": 157.3,
-    "surplus": 1.98
+    "player_name": "Kyle Monangai",
+    "position": "RB",
+    "round": 8,
+    "overall_pick": 91,
+    "points": 86.3,
+    "surplus": -26.25
+   },
+   {
+    "season": 2026,
+    "manager_user": "1136842855890366464",
+    "name": "Kep",
+    "player_name": "Jayden Daniels",
+    "position": "QB",
+    "round": 3,
+    "overall_pick": 30,
+    "points": 160.52,
+    "surplus": 4.64
    }
   ],
   "475399371639222272": [
@@ -1207,7 +1207,7 @@
     "round": 6,
     "overall_pick": 61,
     "points": 33.8,
-    "surplus": -88.55
+    "surplus": -99.63
    },
    {
     "season": 2023,
@@ -1228,8 +1228,8 @@
     "position": "QB",
     "round": 1,
     "overall_pick": 12,
-    "points": 148.98,
-    "surplus": -70.16
+    "points": 170.14,
+    "surplus": -62.63
    }
   ],
   "608781531883859968": [
@@ -1253,7 +1253,7 @@
     "round": 6,
     "overall_pick": 71,
     "points": 38.6,
-    "surplus": -83.75
+    "surplus": -94.83
    },
    {
     "season": 2023,
@@ -1285,8 +1285,8 @@
     "position": "RB",
     "round": 5,
     "overall_pick": 50,
-    "points": 68.3,
-    "surplus": -58.91
+    "points": 76.2,
+    "surplus": -55.18
    }
   ],
   "710284244835979264": [
@@ -1359,6 +1359,17 @@
     "surplus": -135.69
    },
    {
+    "season": 2026,
+    "manager_user": "716698629934481408",
+    "name": "Chuck",
+    "player_name": "De'Von Achane",
+    "position": "RB",
+    "round": 2,
+    "overall_pick": 17,
+    "points": 24.6,
+    "surplus": -126.88
+   },
+   {
     "season": 2023,
     "manager_user": "716698629934481408",
     "name": "Chuck",
@@ -1368,17 +1379,6 @@
     "overall_pick": 49,
     "points": 16.0,
     "surplus": -125.82
-   },
-   {
-    "season": 2026,
-    "manager_user": "716698629934481408",
-    "name": "Chuck",
-    "player_name": "De'Von Achane",
-    "position": "RB",
-    "round": 2,
-    "overall_pick": 17,
-    "points": 24.6,
-    "surplus": -114.87
    },
    {
     "season": 2023,
@@ -1427,6 +1427,17 @@
     "surplus": -149.28
    },
    {
+    "season": 2026,
+    "manager_user": "735974647736213504",
+    "name": "Towsk",
+    "player_name": "A.J. Brown",
+    "position": "WR",
+    "round": 2,
+    "overall_pick": 24,
+    "points": 22.8,
+    "surplus": -128.67
+   },
+   {
     "season": 2025,
     "manager_user": "735974647736213504",
     "name": "Towsk",
@@ -1436,17 +1447,6 @@
     "overall_pick": 66,
     "points": -1.2,
     "surplus": -116.92
-   },
-   {
-    "season": 2026,
-    "manager_user": "735974647736213504",
-    "name": "Towsk",
-    "player_name": "A.J. Brown",
-    "position": "WR",
-    "round": 2,
-    "overall_pick": 24,
-    "points": 22.8,
-    "surplus": -116.67
    },
    {
     "season": 2023,
@@ -1606,7 +1606,7 @@
     "round": 3,
     "overall_pick": 34,
     "points": 53.4,
-    "surplus": -99.39
+    "surplus": -102.48
    },
    {
     "season": 2024,
@@ -1730,8 +1730,8 @@
     "position": "RB",
     "round": 6,
     "overall_pick": 64,
-    "points": 42.8,
-    "surplus": -79.55
+    "points": 53.5,
+    "surplus": -79.93
    },
    {
     "season": 2021,
@@ -1765,8 +1765,8 @@
     "position": "WR",
     "round": 4,
     "overall_pick": 44,
-    "points": 94.6,
-    "surplus": -60.72
+    "points": 103.8,
+    "surplus": -66.64
    },
    {
     "season": 2025,
@@ -1806,83 +1806,83 @@
  "by_round": [
   {
    "round": 1,
-   "avg_points": 224.58,
-   "hit_rate": 0.5469
+   "avg_points": 227.14,
+   "hit_rate": 0.5781
   },
   {
    "round": 2,
-   "avg_points": 189.73,
-   "hit_rate": 0.5156
+   "avg_points": 191.98,
+   "hit_rate": 0.4844
   },
   {
    "round": 3,
-   "avg_points": 162.56,
+   "avg_points": 163.14,
    "hit_rate": 0.4844
   },
   {
    "round": 4,
-   "avg_points": 164.99,
-   "hit_rate": 0.5156
+   "avg_points": 167.83,
+   "hit_rate": 0.5
   },
   {
    "round": 5,
-   "avg_points": 147.04,
+   "avg_points": 147.82,
    "hit_rate": 0.5469
   },
   {
    "round": 6,
-   "avg_points": 138.39,
-   "hit_rate": 0.5469
+   "avg_points": 140.47,
+   "hit_rate": 0.5625
   },
   {
    "round": 7,
-   "avg_points": 129.64,
-   "hit_rate": 0.4844
+   "avg_points": 131.39,
+   "hit_rate": 0.5
   },
   {
    "round": 8,
-   "avg_points": 120.99,
+   "avg_points": 122.24,
    "hit_rate": 0.5
   },
   {
    "round": 9,
-   "avg_points": 110.98,
-   "hit_rate": 0.5156
+   "avg_points": 112.47,
+   "hit_rate": 0.5469
   },
   {
    "round": 10,
-   "avg_points": 126.38,
-   "hit_rate": 0.4844
+   "avg_points": 127.99,
+   "hit_rate": 0.5
   },
   {
    "round": 11,
-   "avg_points": 96.59,
-   "hit_rate": 0.4531
+   "avg_points": 97.81,
+   "hit_rate": 0.4688
   },
   {
    "round": 12,
-   "avg_points": 84.97,
-   "hit_rate": 0.4062
+   "avg_points": 85.8,
+   "hit_rate": 0.4375
   },
   {
    "round": 13,
-   "avg_points": 85.44,
+   "avg_points": 86.84,
    "hit_rate": 0.5469
   },
   {
    "round": 14,
-   "avg_points": 87.36,
+   "avg_points": 87.92,
    "hit_rate": 0.5156
   },
   {
    "round": 15,
-   "avg_points": 72.65,
+   "avg_points": 73.04,
    "hit_rate": 0.4688
   },
   {
    "round": 16,
-   "avg_points": 74.6,
-   "hit_rate": 0.4219
+   "avg_points": 75.25,
+   "hit_rate": 0.4375
   },
   {
    "round": 17,

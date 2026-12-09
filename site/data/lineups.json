@@ -430,98 +430,98 @@
    {
     "user_id": "1136842855890366464",
     "name": "Kep",
-    "actual": 1605.9,
-    "optimal": 1774.83,
-    "efficiency": 0.9048,
-    "bench_left": 168.93
+    "actual": 1722.91,
+    "optimal": 1933.64,
+    "efficiency": 0.891,
+    "bench_left": 210.73
    },
    {
     "user_id": "475399371639222272",
     "name": "Clem",
-    "actual": 1493.71,
-    "optimal": 1663.49,
-    "efficiency": 0.8979,
-    "bench_left": 169.78
+    "actual": 1614.01,
+    "optimal": 1805.39,
+    "efficiency": 0.894,
+    "bench_left": 191.38
    },
    {
     "user_id": "608781531883859968",
     "name": "Benny G",
-    "actual": 1719.63,
-    "optimal": 1863.87,
-    "efficiency": 0.9226,
-    "bench_left": 144.24
+    "actual": 1881.48,
+    "optimal": 2026.92,
+    "efficiency": 0.9282,
+    "bench_left": 145.44
    },
    {
     "user_id": "710284244835979264",
     "name": "B-Husk",
-    "actual": 1492.04,
-    "optimal": 1648.1,
-    "efficiency": 0.9053,
-    "bench_left": 156.06
+    "actual": 1629.22,
+    "optimal": 1788.18,
+    "efficiency": 0.9111,
+    "bench_left": 158.96
    },
    {
     "user_id": "716698629934481408",
     "name": "Chuck",
-    "actual": 1624.16,
-    "optimal": 1781.99,
-    "efficiency": 0.9114,
-    "bench_left": 157.83
+    "actual": 1734.12,
+    "optimal": 1928.45,
+    "efficiency": 0.8992,
+    "bench_left": 194.33
    },
    {
     "user_id": "735974647736213504",
     "name": "Towsk",
-    "actual": 1433.73,
-    "optimal": 1648.67,
-    "efficiency": 0.8696,
-    "bench_left": 214.94
+    "actual": 1568.06,
+    "optimal": 1798.6,
+    "efficiency": 0.8718,
+    "bench_left": 230.54
    },
    {
     "user_id": "736077599457026048",
     "name": "Johnson",
-    "actual": 1757.06,
-    "optimal": 1968.44,
-    "efficiency": 0.8926,
-    "bench_left": 211.38
+    "actual": 1856.74,
+    "optimal": 2078.77,
+    "efficiency": 0.8932,
+    "bench_left": 222.03
    },
    {
     "user_id": "736740647758938112",
     "name": "BJ",
-    "actual": 1650.22,
-    "optimal": 1809.61,
-    "efficiency": 0.9119,
-    "bench_left": 159.39
+    "actual": 1727.72,
+    "optimal": 1912.03,
+    "efficiency": 0.9036,
+    "bench_left": 184.31
    },
    {
     "user_id": "736744257179770880",
     "name": "Drobny",
-    "actual": 1575.33,
-    "optimal": 1658.75,
-    "efficiency": 0.9497,
-    "bench_left": 83.42
+    "actual": 1694.38,
+    "optimal": 1778.3,
+    "efficiency": 0.9528,
+    "bench_left": 83.92
    },
    {
     "user_id": "736803054736822272",
     "name": "Wicko",
-    "actual": 1574.61,
-    "optimal": 1784.01,
-    "efficiency": 0.8826,
-    "bench_left": 209.4
+    "actual": 1728.19,
+    "optimal": 1953.49,
+    "efficiency": 0.8847,
+    "bench_left": 225.3
    },
    {
     "user_id": "737091087440674816",
     "name": "Siri",
-    "actual": 1517.68,
-    "optimal": 1592.36,
-    "efficiency": 0.9531,
-    "bench_left": 74.68
+    "actual": 1625.42,
+    "optimal": 1717.5,
+    "efficiency": 0.9464,
+    "bench_left": 92.08
    },
    {
     "user_id": "865793938542456832",
     "name": "Beaut",
-    "actual": 1794.32,
-    "optimal": 1986.0,
-    "efficiency": 0.9035,
-    "bench_left": 191.68
+    "actual": 1905.89,
+    "optimal": 2116.17,
+    "efficiency": 0.9006,
+    "bench_left": 210.28
    }
   ]
  },
@@ -529,98 +529,98 @@
   {
    "user_id": "1136842855890366464",
    "name": "Kep",
-   "actual": 3535.91,
-   "optimal": 3987.07,
-   "efficiency": 0.8868,
-   "bench_left": 451.16
+   "actual": 3652.92,
+   "optimal": 4145.88,
+   "efficiency": 0.8811,
+   "bench_left": 492.96
   },
   {
    "user_id": "475399371639222272",
    "name": "Clem",
-   "actual": 11084.4,
-   "optimal": 12420.95,
-   "efficiency": 0.8924,
-   "bench_left": 1336.55
+   "actual": 11204.7,
+   "optimal": 12562.85,
+   "efficiency": 0.8919,
+   "bench_left": 1358.15
   },
   {
    "user_id": "608781531883859968",
    "name": "Benny G",
-   "actual": 11982.12,
-   "optimal": 13059.59,
-   "efficiency": 0.9175,
-   "bench_left": 1077.47
+   "actual": 12143.97,
+   "optimal": 13222.64,
+   "efficiency": 0.9184,
+   "bench_left": 1078.67
   },
   {
    "user_id": "710284244835979264",
    "name": "B-Husk",
-   "actual": 10926.3,
-   "optimal": 12187.74,
-   "efficiency": 0.8965,
-   "bench_left": 1261.44
+   "actual": 11063.48,
+   "optimal": 12327.82,
+   "efficiency": 0.8974,
+   "bench_left": 1264.34
   },
   {
    "user_id": "716698629934481408",
    "name": "Chuck",
-   "actual": 10695.37,
-   "optimal": 12088.19,
-   "efficiency": 0.8848,
-   "bench_left": 1392.82
+   "actual": 10805.33,
+   "optimal": 12234.65,
+   "efficiency": 0.8832,
+   "bench_left": 1429.32
   },
   {
    "user_id": "735974647736213504",
    "name": "Towsk",
-   "actual": 11330.27,
-   "optimal": 12622.53,
+   "actual": 11464.6,
+   "optimal": 12772.46,
    "efficiency": 0.8976,
-   "bench_left": 1292.26
+   "bench_left": 1307.86
   },
   {
    "user_id": "736077599457026048",
    "name": "Johnson",
-   "actual": 11560.74,
-   "optimal": 13311.93,
-   "efficiency": 0.8684,
-   "bench_left": 1751.19
+   "actual": 11660.42,
+   "optimal": 13422.26,
+   "efficiency": 0.8687,
+   "bench_left": 1761.84
   },
   {
    "user_id": "736740647758938112",
    "name": "BJ",
-   "actual": 10736.89,
-   "optimal": 12215.69,
-   "efficiency": 0.8789,
-   "bench_left": 1478.8
+   "actual": 10814.39,
+   "optimal": 12318.11,
+   "efficiency": 0.8779,
+   "bench_left": 1503.72
   },
   {
    "user_id": "736744257179770880",
    "name": "Drobny",
-   "actual": 10924.11,
-   "optimal": 12297.64,
-   "efficiency": 0.8883,
-   "bench_left": 1373.53
+   "actual": 11043.16,
+   "optimal": 12417.19,
+   "efficiency": 0.8893,
+   "bench_left": 1374.03
   },
   {
    "user_id": "736803054736822272",
    "name": "Wicko",
-   "actual": 10913.72,
-   "optimal": 12288.98,
-   "efficiency": 0.8881,
-   "bench_left": 1375.26
+   "actual": 11067.3,
+   "optimal": 12458.46,
+   "efficiency": 0.8883,
+   "bench_left": 1391.16
   },
   {
    "user_id": "737091087440674816",
    "name": "Siri",
-   "actual": 10457.37,
-   "optimal": 11887.37,
-   "efficiency": 0.8797,
-   "bench_left": 1430.0
+   "actual": 10565.11,
+   "optimal": 12012.51,
+   "efficiency": 0.8795,
+   "bench_left": 1447.4
   },
   {
    "user_id": "865793938542456832",
    "name": "Beaut",
-   "actual": 3624.71,
-   "optimal": 4002.24,
-   "efficiency": 0.9057,
-   "bench_left": 377.53
+   "actual": 3736.28,
+   "optimal": 4132.41,
+   "efficiency": 0.9041,
+   "bench_left": 396.13
   }
  ],
  "worst_benchings": [

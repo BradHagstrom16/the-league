@@ -590,7 +590,7 @@ season,transaction_id,week,type,status,created_ms,created_date,roster_id,manager
 2022,898640873439588352,11,waiver,failed,1668615189469,2022-11-16,2,Erjohnson14,add,8130,Trey McBride,TE,1
 2022,898640838182268928,11,waiver,failed,1668615181063,2022-11-16,2,Erjohnson14,add,7553,Kyle Pitts Sr.,TE,5
 2022,898637986705629184,11,waiver,complete,1668614501218,2022-11-16,7,KingTowsk,add,8167,Christian Watson,WR,21
-2022,898637986705629184,11,waiver,complete,1668614501218,2022-11-16,7,KingTowsk,drop,6828,AJ Dillon,RB,
+2022,898637986705629184,11,waiver,complete,1668614501218,2022-11-16,7,KingTowsk,drop,6828,A.J. Dillon,RB,
 2022,898636370833293312,11,waiver,complete,1668614115964,2022-11-16,2,Erjohnson14,add,4973,Hayden Hurst,TE,2
 2022,898636370833293312,11,waiver,complete,1668614115964,2022-11-16,2,Erjohnson14,drop,8150,Kyren Williams,RB,
 2022,898606658018746368,11,free_agent,complete,1668607031877,2022-11-16,4,jdrobny,drop,4195,Jake Elliott,K,
@@ -601,7 +601,7 @@ season,transaction_id,week,type,status,created_ms,created_date,roster_id,manager
 2022,903558594312884224,12,waiver,complete,1669787665492,2022-11-29,10,cc5597,add,SEA,Seattle Seahawks,DEF,5
 2022,903558594312884224,12,waiver,complete,1669787665492,2022-11-29,10,cc5597,drop,5890,Damien Harris,RB,
 2022,903515803721465856,12,waiver,complete,1669777463420,2022-11-29,6,JSanDusky69,add,8150,Kyren Williams,RB,4
-2022,903515765976846336,12,waiver,complete,1669777454421,2022-11-29,6,JSanDusky69,add,6828,AJ Dillon,RB,0
+2022,903515765976846336,12,waiver,complete,1669777454421,2022-11-29,6,JSanDusky69,add,6828,A.J. Dillon,RB,0
 2022,903468421268881408,12,waiver,complete,1669766166563,2022-11-29,7,KingTowsk,add,TEN,Tennessee Titans,DEF,0
 2022,903468421268881408,12,waiver,complete,1669766166563,2022-11-29,7,KingTowsk,drop,MIA,Miami Dolphins,DEF,
 2022,903467607573872640,12,waiver,failed,1669765972563,2022-11-29,7,KingTowsk,add,5089,Mike White,QB,1
@@ -653,7 +653,7 @@ season,transaction_id,week,type,status,created_ms,created_date,roster_id,manager
 2022,901183513716469760,12,free_agent,complete,1669221402151,2022-11-23,8,TylerWicks,drop,5086,Marquez Valdes-Scantling,WR,
 2022,906080990764707840,13,waiver,complete,1670389051671,2022-12-06,8,TylerWicks,add,8138,James Cook III,RB,10
 2022,906079805429182464,13,waiver,complete,1670388769064,2022-12-06,8,TylerWicks,add,6149,Darius Slayton,WR,10
-2022,905961469181796352,13,waiver,complete,1670360555504,2022-12-06,10,cc5597,add,6828,AJ Dillon,RB,16
+2022,905961469181796352,13,waiver,complete,1670360555504,2022-12-06,10,cc5597,add,6828,A.J. Dillon,RB,16
 2022,905961469181796352,13,waiver,complete,1670360555504,2022-12-06,10,cc5597,drop,5248,Gus Edwards,RB,
 2022,905919358549909504,13,waiver,failed,1670350515547,2022-12-06,7,KingTowsk,add,LAR,Los Angeles Rams,DEF,0
 2022,905919115913613312,13,waiver,failed,1670350457698,2022-12-06,7,KingTowsk,add,1266,Greg Zuerlein,K,0
@@ -674,7 +674,7 @@ season,transaction_id,week,type,status,created_ms,created_date,roster_id,manager
 2022,905171694892204032,13,waiver,complete,1670172258640,2022-12-04,4,jdrobny,add,4147,Samaje Perine,RB,6
 2022,905159301562560512,13,waiver,failed,1670169303840,2022-12-04,2,Erjohnson14,add,4147,Samaje Perine,RB,6
 2022,904493362491641856,13,waiver,complete,1670010531593,2022-12-02,6,JSanDusky69,add,2161,Jerick McKinnon,RB,0
-2022,904493362491641856,13,waiver,complete,1670010531593,2022-12-02,6,JSanDusky69,drop,6828,AJ Dillon,RB,
+2022,904493362491641856,13,waiver,complete,1670010531593,2022-12-02,6,JSanDusky69,drop,6828,A.J. Dillon,RB,
 2022,904203777161670656,13,waiver,complete,1669941489071,2022-12-01,2,Erjohnson14,add,PIT,Pittsburgh Steelers,DEF,0
 2022,904203777161670656,13,waiver,complete,1669941489071,2022-12-01,2,Erjohnson14,drop,8130,Trey McBride,TE,
 2022,904132533116223488,13,waiver,complete,1669924503166,2022-12-01,9,brockhusk,add,GB,Green Bay Packers,DEF,3

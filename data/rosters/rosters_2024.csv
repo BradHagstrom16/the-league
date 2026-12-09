@@ -40,7 +40,7 @@ season,roster_id,manager,team_name,player_id,player_name,position,nfl_team,slot
 2024,3,MaxSirianni,Joeybagofdonuts2.0,4199,Aaron Jones Sr.,RB,MIN,starter
 2024,3,MaxSirianni,Joeybagofdonuts2.0,4988,Nick Chubb,RB,,bench
 2024,3,MaxSirianni,Joeybagofdonuts2.0,5010,Will Dissly,TE,,bench
-2024,3,MaxSirianni,Joeybagofdonuts2.0,5086,Marquez Valdes-Scantling,WR,,bench
+2024,3,MaxSirianni,Joeybagofdonuts2.0,5086,Marquez Valdes-Scantling,WR,DAL,bench
 2024,3,MaxSirianni,Joeybagofdonuts2.0,5846,DK Metcalf,WR,PIT,starter
 2024,3,MaxSirianni,Joeybagofdonuts2.0,6650,Chase McLaughlin,K,TB,starter
 2024,3,MaxSirianni,Joeybagofdonuts2.0,6770,Joe Burrow,QB,CIN,starter
@@ -52,7 +52,7 @@ season,roster_id,manager,team_name,player_id,player_name,position,nfl_team,slot
 2024,4,jdrobny,Stick in the Mud,4046,Patrick Mahomes,QB,KC,starter
 2024,4,jdrobny,Stick in the Mud,4217,George Kittle,TE,SF,bench
 2024,4,jdrobny,Stick in the Mud,5927,Terry McLaurin,WR,WAS,bench
-2024,4,jdrobny,Stick in the Mud,6806,J.K. Dobbins,RB,DEN,ir
+2024,4,jdrobny,Stick in the Mud,6806,J.K. Dobbins,RB,JAX,ir
 2024,4,jdrobny,Stick in the Mud,7042,Tyler Bass,K,BUF,bench
 2024,4,jdrobny,Stick in the Mud,7049,Jauan Jennings,WR,,bench
 2024,4,jdrobny,Stick in the Mud,8136,Rachaad White,RB,WAS,bench

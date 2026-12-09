@@ -270,7 +270,7 @@ season,transaction_id,week,type,status,created_ms,created_date,roster_id,manager
 2023,1017548755396132864,5,waiver,complete,1696965037729,2023-10-10,2,Erjohnson14,drop,7608,Khalil Herbert,RB,
 2023,1017546683367899136,5,free_agent,complete,1696964543719,2023-10-10,2,Erjohnson14,drop,7562,Tutu Atwell,WR,
 2023,1017520487045439488,5,waiver,complete,1696958298029,2023-10-10,3,MaxSirianni,add,11199,Emari Demercado,RB,52
-2023,1017520487045439488,5,waiver,complete,1696958298029,2023-10-10,3,MaxSirianni,drop,6828,AJ Dillon,RB,
+2023,1017520487045439488,5,waiver,complete,1696958298029,2023-10-10,3,MaxSirianni,drop,6828,A.J. Dillon,RB,
 2023,1017477572285898752,5,waiver,failed,1696948066353,2023-10-10,9,brockhusk,add,KC,Kansas City Chiefs,DEF,2
 2023,1017251159884660736,5,free_agent,complete,1696894085430,2023-10-09,7,KingTowsk,add,2359,Ameer Abdullah,RB,
 2023,1016595146521075712,5,waiver,complete,1696737679656,2023-10-07,7,KingTowsk,add,TEN,Tennessee Titans,DEF,0

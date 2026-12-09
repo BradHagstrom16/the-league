@@ -122,7 +122,7 @@ season,roster_id,manager,team_name,player_id,player_name,position,nfl_team,slot
 2021,7,KingTowsk,The Toilet Bowl Champ,6790,D'Andre Swift,RB,CHI,bench
 2021,7,KingTowsk,The Toilet Bowl Champ,6803,Brandon Aiyuk,WR,WAS,bench
 2021,7,KingTowsk,The Toilet Bowl Champ,6820,Clyde Edwards-Helaire,RB,,starter
-2021,7,KingTowsk,The Toilet Bowl Champ,6828,AJ Dillon,RB,,bench
+2021,7,KingTowsk,The Toilet Bowl Champ,6828,A.J. Dillon,RB,PHI,bench
 2021,7,KingTowsk,The Toilet Bowl Champ,6943,Gabe Davis,WR,,ir
 2021,7,KingTowsk,The Toilet Bowl Champ,7526,Jaylen Waddle,WR,DEN,starter
 2021,7,KingTowsk,The Toilet Bowl Champ,7607,Michael Carter,RB,TEN,starter
@@ -180,7 +180,7 @@ season,roster_id,manager,team_name,player_id,player_name,position,nfl_team,slot
 2021,10,cc5597,No Punt Intended,6770,Joe Burrow,QB,CIN,starter
 2021,10,cc5597,No Punt Intended,6801,Tee Higgins,WR,CIN,starter
 2021,10,cc5597,No Punt Intended,7090,Darnell Mooney,WR,NYG,starter
-2021,10,cc5597,No Punt Intended,7561,Elijah Mitchell,RB,PHI,starter
+2021,10,cc5597,No Punt Intended,7561,Elijah Mitchell,RB,,starter
 2021,10,cc5597,No Punt Intended,7611,Rhamondre Stevenson,RB,NE,bench
 2021,10,cc5597,No Punt Intended,DAL,Dallas Cowboys,DEF,DAL,starter
 2021,10,cc5597,No Punt Intended,MIA,Miami Dolphins,DEF,MIA,bench
