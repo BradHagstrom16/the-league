@@ -379,89 +379,99 @@
     "user_id": "735974647736213504",
     "name": "Towsk",
     "spent": 86.0,
-    "points_after": 219.26,
-    "ppd": 2.55
+    "points_after": 229.06,
+    "ppd": 2.66
    },
    {
     "user_id": "475399371639222272",
     "name": "Clem",
     "spent": 72.0,
-    "points_after": 217.85,
-    "ppd": 3.03
-   },
-   {
-    "user_id": "716698629934481408",
-    "name": "Chuck",
-    "spent": 81.0,
-    "points_after": 204.05,
-    "ppd": 2.52
+    "points_after": 225.1,
+    "ppd": 3.13
    },
    {
     "user_id": "865793938542456832",
     "name": "Beaut",
     "spent": 62.0,
-    "points_after": 199.3,
-    "ppd": 3.21
+    "points_after": 216.65,
+    "ppd": 3.49
+   },
+   {
+    "user_id": "716698629934481408",
+    "name": "Chuck",
+    "spent": 88.0,
+    "points_after": 216.45,
+    "ppd": 2.46
    },
    {
     "user_id": "736077599457026048",
     "name": "Johnson",
-    "spent": 113.0,
-    "points_after": 172.7,
-    "ppd": 1.53
-   },
-   {
-    "user_id": "710284244835979264",
-    "name": "B-Husk",
-    "spent": 104.0,
-    "points_after": 120.31,
-    "ppd": 1.16
+    "spent": 130.0,
+    "points_after": 208.8,
+    "ppd": 1.61
    },
    {
     "user_id": "737091087440674816",
     "name": "Siri",
     "spent": 108.0,
-    "points_after": 115.72,
-    "ppd": 1.07
+    "points_after": 141.02,
+    "ppd": 1.31
    },
    {
-    "user_id": "608781531883859968",
-    "name": "Benny G",
-    "spent": 130.0,
-    "points_after": 111.94,
-    "ppd": 0.86
-   },
-   {
-    "user_id": "1136842855890366464",
-    "name": "Kep",
-    "spent": 54.0,
-    "points_after": 98.61,
-    "ppd": 1.83
+    "user_id": "710284244835979264",
+    "name": "B-Husk",
+    "spent": 108.0,
+    "points_after": 133.31,
+    "ppd": 1.23
    },
    {
     "user_id": "736744257179770880",
     "name": "Drobny",
     "spent": 110.0,
-    "points_after": 91.75,
-    "ppd": 0.83
+    "points_after": 128.85,
+    "ppd": 1.17
+   },
+   {
+    "user_id": "1136842855890366464",
+    "name": "Kep",
+    "spent": 54.0,
+    "points_after": 114.81,
+    "ppd": 2.13
+   },
+   {
+    "user_id": "608781531883859968",
+    "name": "Benny G",
+    "spent": 131.0,
+    "points_after": 111.94,
+    "ppd": 0.85
    },
    {
     "user_id": "736740647758938112",
     "name": "BJ",
-    "spent": 45.0,
-    "points_after": 71.6,
-    "ppd": 1.59
+    "spent": 90.0,
+    "points_after": 89.3,
+    "ppd": 0.99
    },
    {
     "user_id": "736803054736822272",
     "name": "Wicko",
-    "spent": 71.0,
-    "points_after": 41.3,
-    "ppd": 0.58
+    "spent": 81.0,
+    "points_after": 59.15,
+    "ppd": 0.73
    }
   ]
  },
  "best_buys": [
+  {
+   "season": 2026,
+   "week": 5,
+   "user_id": "735974647736213504",
+   "name": "Towsk",
+   "player_name": "T.J. Hockenson",
+   "bid": 1.0,
+   "points_after": 87.0,
+   "ppd": 87.0
+  },
   {
    "season": 2025,
    "week": 1,
@@ -491,16 +501,6 @@
    "bid": 1.0,
    "points_after": 78.5,
    "ppd": 78.5
-  },
-  {
-   "season": 2026,
-   "week": 5,
-   "user_id": "735974647736213504",
-   "name": "Towsk",
-   "player_name": "T.J. Hockenson",
-   "bid": 1.0,
-   "points_after": 77.2,
-   "ppd": 77.2
   },
   {
    "season": 2023,
@@ -737,6 +737,16 @@
    "ppd": 26.4
   },
   {
+   "season": 2026,
+   "week": 2,
+   "user_id": "865793938542456832",
+   "name": "Beaut",
+   "player_name": "Minnesota Vikings",
+   "bid": 6.0,
+   "points_after": 131.85,
+   "ppd": 21.98
+  },
+  {
    "season": 2025,
    "week": 2,
    "user_id": "736077599457026048",
@@ -755,16 +765,6 @@
    "bid": 0.0,
    "points_after": 129.6,
    "ppd": null
-  },
-  {
-   "season": 2022,
-   "week": 5,
-   "user_id": "736077599457026048",
-   "name": "Johnson",
-   "player_name": "Kenneth Walker III",
-   "bid": 99.0,
-   "points_after": 124.0,
-   "ppd": 1.25
   }
  ],
  "trades": [
@@ -2593,7 +2593,7 @@
       "Bhayshul Tuten",
       "Jaylen Waddle"
      ],
-     "points_after": 161.6
+     "points_after": 175.5
     },
     {
      "user_id": "710284244835979264",
@@ -2606,7 +2606,7 @@
     }
    ],
    "winner_user_id": "608781531883859968",
-   "margin": 113.4
+   "margin": 127.3
   },
   {
    "transaction_id": "1408599770846576640",
@@ -2620,7 +2620,7 @@
      "players_gained": [
       "Jacoby Brissett"
      ],
-     "points_after": 89.62
+     "points_after": 111.14
     },
     {
      "user_id": "1136842855890366464",
@@ -2631,8 +2631,8 @@
      "points_after": 100.66
     }
    ],
-   "winner_user_id": "1136842855890366464",
-   "margin": 11.04
+   "winner_user_id": "608781531883859968",
+   "margin": 10.48
   },
   {
    "transaction_id": "1419117610804445184",
@@ -2646,7 +2646,7 @@
      "players_gained": [
       "Cam Ward"
      ],
-     "points_after": 75.24
+     "points_after": 96.28
     },
     {
      "user_id": "1136842855890366464",
@@ -2656,7 +2656,7 @@
     }
    ],
    "winner_user_id": "735974647736213504",
-   "margin": 75.24
+   "margin": 96.28
   },
   {
    "transaction_id": "1421965213694959616",
@@ -2695,7 +2695,7 @@
       "Brock Bowers",
       "Emeka Egbuka"
      ],
-     "points_after": 3.8
+     "points_after": 12.3
     },
     {
      "user_id": "710284244835979264",
@@ -2704,11 +2704,11 @@
       "Dallas Goedert",
       "Bijan Robinson"
      ],
-     "points_after": 60.6
+     "points_after": 75.0
     }
    ],
    "winner_user_id": "710284244835979264",
-   "margin": 56.8
+   "margin": 62.7
   },
   {
    "transaction_id": "1428631519395586048",
@@ -2724,7 +2724,7 @@
       "Colston Loveland",
       "Justin Jefferson"
      ],
-     "points_after": 126.4
+     "points_after": 153.8
     },
     {
      "user_id": "475399371639222272",
@@ -2733,11 +2733,11 @@
       "Matthew Golden",
       "Tucker Kraft"
      ],
-     "points_after": 38.1
+     "points_after": 63.5
     }
    ],
    "winner_user_id": "736803054736822272",
-   "margin": 88.3
+   "margin": 90.3
   },
   {
    "transaction_id": "1429167215508221952",
@@ -2751,7 +2751,7 @@
      "players_gained": [
       "Kirk Cousins"
      ],
-     "points_after": 32.42
+     "points_after": 36.96
     },
     {
      "user_id": "475399371639222272",
@@ -2760,11 +2760,11 @@
       "Joe Milton",
       "Chuba Hubbard"
      ],
-     "points_after": 99.24
+     "points_after": 141.2
     }
    ],
    "winner_user_id": "475399371639222272",
-   "margin": 66.82
+   "margin": 104.24
   },
   {
    "transaction_id": "1430680001006542848",
@@ -2814,11 +2814,11 @@
       "Brandon Aiyuk",
       "Houston Texans"
      ],
-     "points_after": 0.0
+     "points_after": 5.8
     }
    ],
-   "winner_user_id": "736740647758938112",
-   "margin": 0.0
+   "winner_user_id": "1136842855890366464",
+   "margin": 5.8
   },
   {
    "transaction_id": "1434224204395352064",
@@ -2833,7 +2833,7 @@
       "Caleb Williams",
       "DK Metcalf"
      ],
-     "points_after": 0.0
+     "points_after": 29.98
     },
     {
      "user_id": "475399371639222272",
@@ -2842,62 +2842,62 @@
       "Tyler Shough",
       "Carnell Tate"
      ],
-     "points_after": 0.0
+     "points_after": 23.7
     }
    ],
    "winner_user_id": "736744257179770880",
-   "margin": 0.0
+   "margin": 6.28
   }
  ],
  "activity": {
   "736077599457026048": {
-   "adds": 231,
+   "adds": 234,
    "drops": 230,
    "trades": 25
   },
   "475399371639222272": {
-   "adds": 178,
+   "adds": 179,
    "drops": 179,
    "trades": 18
   },
   "736803054736822272": {
-   "adds": 102,
-   "drops": 100,
+   "adds": 103,
+   "drops": 101,
    "trades": 8
   },
   "608781531883859968": {
-   "adds": 329,
-   "drops": 337,
+   "adds": 338,
+   "drops": 347,
    "trades": 24
   },
   "710284244835979264": {
-   "adds": 154,
-   "drops": 153,
+   "adds": 156,
+   "drops": 155,
    "trades": 9
   },
   "735974647736213504": {
-   "adds": 379,
-   "drops": 373,
+   "adds": 381,
+   "drops": 376,
    "trades": 30
   },
   "737091087440674816": {
-   "adds": 100,
-   "drops": 100,
+   "adds": 102,
+   "drops": 102,
    "trades": 4
   },
   "736740647758938112": {
-   "adds": 210,
-   "drops": 209,
+   "adds": 217,
+   "drops": 216,
    "trades": 16
   },
   "736744257179770880": {
-   "adds": 142,
-   "drops": 139,
+   "adds": 143,
+   "drops": 140,
    "trades": 7
   },
   "716698629934481408": {
-   "adds": 144,
-   "drops": 145,
+   "adds": 146,
+   "drops": 147,
    "trades": 12
   },
   "865793938542456832": {

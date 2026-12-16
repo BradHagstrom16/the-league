@@ -155,18 +155,18 @@ season,week,roster_id,manager,team_name,points,opponent_roster_id,opponent_manag
 2026,13,10,cc5597,Keeper university,120.3,4,jdrobny,119.05,W,False
 2026,13,11,Jacktaco98,Young Stroud boys,111.57,7,KingTowsk,134.33,L,False
 2026,13,12,akepple9,Project Skrilla ,117.01,1,bgreenblatt,161.85,L,False
-2026,14,1,bgreenblatt,Tuten & The Blowfish,0,9,brockhusk,0,T,False
-2026,14,2,Erjohnson14,McJohnsons Johnson,0,11,Jacktaco98,0,T,False
-2026,14,3,MaxSirianni,Maye you CeeDeez Nuts,0,10,cc5597,0,T,False
-2026,14,4,jdrobny,Stick em up,0,6,JSanDusky69,0,T,False
-2026,14,5,charliekaufmann,Clownin’ Around,0,7,KingTowsk,0,T,False
-2026,14,6,JSanDusky69,The Stanky Knee,0,4,jdrobny,0,T,False
-2026,14,7,KingTowsk,FireBlashill FireDavidson,0,5,charliekaufmann,0,T,False
-2026,14,8,TylerWicks,Don’t Stop Bo-lievin’,0,12,akepple9,0,T,False
-2026,14,9,brockhusk,Just End The Season,0,1,bgreenblatt,0,T,False
-2026,14,10,cc5597,Keeper university,0,3,MaxSirianni,0,T,False
-2026,14,11,Jacktaco98,Young Stroud boys,0,2,Erjohnson14,0,T,False
-2026,14,12,akepple9,Project Skrilla ,0,8,TylerWicks,0,T,False
+2026,14,1,bgreenblatt,Tuten & The Blowfish,97.46,9,brockhusk,121.33,L,False
+2026,14,2,Erjohnson14,McJohnsons Johnson,109.74,11,Jacktaco98,138.09,L,False
+2026,14,3,MaxSirianni,Maye you CeeDeez Nuts,146.71,10,cc5597,140.51,W,False
+2026,14,4,jdrobny,Stick em up,107.82,6,JSanDusky69,147.92,L,False
+2026,14,5,charliekaufmann,Clownin’ Around,126.86,7,KingTowsk,148.53,L,False
+2026,14,6,JSanDusky69,The Stanky Knee,147.92,4,jdrobny,107.82,W,False
+2026,14,7,KingTowsk,FireBlashill FireDavidson,148.53,5,charliekaufmann,126.86,W,False
+2026,14,8,TylerWicks,Don’t Stop Bo-lievin’,157.99,12,akepple9,153.56,W,False
+2026,14,9,brockhusk,Just End The Season,121.33,1,bgreenblatt,97.46,W,False
+2026,14,10,cc5597,Keeper university,140.51,3,MaxSirianni,146.71,L,False
+2026,14,11,Jacktaco98,Young Stroud boys,138.09,2,Erjohnson14,109.74,W,False
+2026,14,12,akepple9,Project Skrilla ,153.56,8,TylerWicks,157.99,L,False
 2026,15,1,bgreenblatt,Tuten & The Blowfish,0,11,Jacktaco98,0,T,True
 2026,15,2,Erjohnson14,McJohnsons Johnson,0,5,charliekaufmann,0,T,True
 2026,15,3,MaxSirianni,Maye you CeeDeez Nuts,0,12,akepple9,0,T,True

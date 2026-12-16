@@ -1336,15 +1336,6 @@
    "surplus": 134.5
   },
   {
-   "season": 2026,
-   "user_id": "736077599457026048",
-   "name": "Johnson",
-   "player_name": "Javonte Williams",
-   "keep_round": 9,
-   "points": 230.8,
-   "surplus": 129.6
-  },
-  {
    "season": 2024,
    "user_id": "608781531883859968",
    "name": "Benny G",
@@ -1352,6 +1343,15 @@
    "keep_round": 9,
    "points": 223.4,
    "surplus": 122.6
+  },
+  {
+   "season": 2026,
+   "user_id": "736077599457026048",
+   "name": "Johnson",
+   "player_name": "Javonte Williams",
+   "keep_round": 9,
+   "points": 230.8,
+   "surplus": 121.2
   },
   {
    "season": 2022,
@@ -1413,8 +1413,8 @@
    "name": "Johnson",
    "player_name": "Trevor Lawrence",
    "keep_round": 8,
-   "points": 211.2,
-   "surplus": 98.6
+   "points": 218.4,
+   "surplus": 97.7
   },
   {
    "season": 2023,
@@ -1490,12 +1490,12 @@
   },
   {
    "season": 2026,
-   "user_id": "736744257179770880",
-   "name": "Drobny",
-   "player_name": "Matthew Stafford",
-   "keep_round": 10,
-   "points": 176.0,
-   "surplus": 73.4
+   "user_id": "1136842855890366464",
+   "name": "Kep",
+   "player_name": "Chris Olave",
+   "keep_round": 6,
+   "points": 219.0,
+   "surplus": 74.4
   },
   {
    "season": 2023,
@@ -1516,6 +1516,15 @@
    "surplus": 70.0
   },
   {
+   "season": 2026,
+   "user_id": "736744257179770880",
+   "name": "Drobny",
+   "player_name": "Matthew Stafford",
+   "keep_round": 10,
+   "points": 181.0,
+   "surplus": 68.4
+  },
+  {
    "season": 2023,
    "user_id": "716698629934481408",
    "name": "Chuck",
@@ -1525,15 +1534,6 @@
    "surplus": 66.1
   },
   {
-   "season": 2026,
-   "user_id": "736740647758938112",
-   "name": "BJ",
-   "player_name": "D'Andre Swift",
-   "keep_round": 6,
-   "points": 198.9,
-   "surplus": 65.5
-  },
-  {
    "season": 2023,
    "user_id": "736803054736822272",
    "name": "Wicko",
@@ -1541,15 +1541,6 @@
    "keep_round": 15,
    "points": 144.7,
    "surplus": 63.8
-  },
-  {
-   "season": 2026,
-   "user_id": "1136842855890366464",
-   "name": "Kep",
-   "player_name": "Chris Olave",
-   "keep_round": 6,
-   "points": 190.9,
-   "surplus": 57.5
   },
   {
    "season": 2022,
@@ -1577,6 +1568,15 @@
    "keep_round": 7,
    "points": 190.9,
    "surplus": 54.7
+  },
+  {
+   "season": 2026,
+   "user_id": "736740647758938112",
+   "name": "BJ",
+   "player_name": "D'Andre Swift",
+   "keep_round": 6,
+   "points": 198.9,
+   "surplus": 54.3
   },
   {
    "season": 2024,
@@ -1633,6 +1633,15 @@
    "surplus": 43.4
   },
   {
+   "season": 2026,
+   "user_id": "737091087440674816",
+   "name": "Siri",
+   "player_name": "Sam Darnold",
+   "keep_round": 11,
+   "points": 145.0,
+   "surplus": 43.3
+  },
+  {
    "season": 2024,
    "user_id": "716698629934481408",
    "name": "Chuck",
@@ -1674,8 +1683,8 @@
    "name": "Towsk",
    "player_name": "Dalton Kincaid",
    "keep_round": 12,
-   "points": 110.6,
-   "surplus": 30.0
+   "points": 118.4,
+   "surplus": 30.9
   },
   {
    "season": 2024,
@@ -1723,24 +1732,6 @@
    "surplus": 23.7
   },
   {
-   "season": 2026,
-   "user_id": "737091087440674816",
-   "name": "Siri",
-   "player_name": "Sam Darnold",
-   "keep_round": 11,
-   "points": 114.6,
-   "surplus": 23.4
-  },
-  {
-   "season": 2026,
-   "user_id": "710284244835979264",
-   "name": "B-Husk",
-   "player_name": "Rome Odunze",
-   "keep_round": 6,
-   "points": 155.9,
-   "surplus": 22.5
-  },
-  {
    "season": 2025,
    "user_id": "736740647758938112",
    "name": "BJ",
@@ -1748,6 +1739,15 @@
    "keep_round": 10,
    "points": 154.1,
    "surplus": 22.0
+  },
+  {
+   "season": 2026,
+   "user_id": "710284244835979264",
+   "name": "B-Husk",
+   "player_name": "Rome Odunze",
+   "keep_round": 6,
+   "points": 166.2,
+   "surplus": 21.6
   },
   {
    "season": 2025,
@@ -1786,15 +1786,6 @@
    "surplus": 14.9
   },
   {
-   "season": 2026,
-   "user_id": "735974647736213504",
-   "name": "Towsk",
-   "player_name": "Quinshon Judkins",
-   "keep_round": 8,
-   "points": 127.2,
-   "surplus": 14.7
-  },
-  {
    "season": 2022,
    "user_id": "737091087440674816",
    "name": "Siri",
@@ -1805,12 +1796,12 @@
   },
   {
    "season": 2026,
-   "user_id": "736744257179770880",
-   "name": "Drobny",
-   "player_name": "Cam Skattebo",
-   "keep_round": 9,
-   "points": 108.2,
-   "surplus": 7.0
+   "user_id": "735974647736213504",
+   "name": "Towsk",
+   "player_name": "Quinshon Judkins",
+   "keep_round": 8,
+   "points": 127.2,
+   "surplus": 6.5
   },
   {
    "season": 2025,
@@ -1829,6 +1820,15 @@
    "keep_round": 12,
    "points": 74.0,
    "surplus": 5.6
+  },
+  {
+   "season": 2026,
+   "user_id": "736744257179770880",
+   "name": "Drobny",
+   "player_name": "Cam Skattebo",
+   "keep_round": 9,
+   "points": 114.4,
+   "surplus": 4.8
   },
   {
    "season": 2023,
@@ -1872,17 +1872,8 @@
    "name": "Wicko",
    "player_name": "Tucker Kraft",
    "keep_round": 9,
-   "points": 99.4,
-   "surplus": -1.8
-  },
-  {
-   "season": 2026,
-   "user_id": "608781531883859968",
-   "name": "Benny G",
-   "player_name": "Emeka Egbuka",
-   "keep_round": 7,
-   "points": 111.9,
-   "surplus": -6.4
+   "points": 108.1,
+   "surplus": -1.5
   },
   {
    "season": 2023,
@@ -1892,6 +1883,15 @@
    "keep_round": 16,
    "points": 52.9,
    "surplus": -8.5
+  },
+  {
+   "season": 2026,
+   "user_id": "608781531883859968",
+   "name": "Benny G",
+   "player_name": "Emeka Egbuka",
+   "keep_round": 7,
+   "points": 120.8,
+   "surplus": -9.2
   },
   {
    "season": 2025,
@@ -1912,15 +1912,6 @@
    "surplus": -13.3
   },
   {
-   "season": 2026,
-   "user_id": "737091087440674816",
-   "name": "Siri",
-   "player_name": "Tyler Warren",
-   "keep_round": 7,
-   "points": 102.0,
-   "surplus": -16.3
-  },
-  {
    "season": 2025,
    "user_id": "608781531883859968",
    "name": "Benny G",
@@ -1937,6 +1928,15 @@
    "keep_round": 14,
    "points": 64.2,
    "surplus": -18.7
+  },
+  {
+   "season": 2026,
+   "user_id": "737091087440674816",
+   "name": "Siri",
+   "player_name": "Tyler Warren",
+   "keep_round": 7,
+   "points": 108.4,
+   "surplus": -21.6
   },
   {
    "season": 2022,
@@ -1993,15 +1993,6 @@
    "surplus": -42.5
   },
   {
-   "season": 2026,
-   "user_id": "736740647758938112",
-   "name": "BJ",
-   "player_name": "Kyle Pitts",
-   "keep_round": 11,
-   "points": 39.5,
-   "surplus": -51.7
-  },
-  {
    "season": 2023,
    "user_id": "736077599457026048",
    "name": "Johnson",
@@ -2034,8 +2025,17 @@
    "name": "Beaut",
    "player_name": "Travis Etienne",
    "keep_round": 6,
-   "points": 70.7,
-   "surplus": -62.7
+   "points": 85.6,
+   "surplus": -59.0
+  },
+  {
+   "season": 2026,
+   "user_id": "736740647758938112",
+   "name": "BJ",
+   "player_name": "Kyle Pitts",
+   "keep_round": 11,
+   "points": 39.5,
+   "surplus": -62.2
   },
   {
    "season": 2024,
@@ -2062,7 +2062,7 @@
    "player_name": "Jaxson Dart",
    "keep_round": 10,
    "points": 26.4,
-   "surplus": -76.2
+   "surplus": -86.2
   },
   {
    "season": 2026,
@@ -2071,7 +2071,7 @@
    "player_name": "Michael Pittman",
    "keep_round": 9,
    "points": 8.8,
-   "surplus": -92.4
+   "surplus": -100.8
   },
   {
    "season": 2022,
@@ -2088,7 +2088,7 @@
    "user_id": "1136842855890366464",
    "name": "Kep",
    "keeps": 2,
-   "avg_surplus": 80.55,
+   "avg_surplus": 89.0,
    "hit_rate": 1.0
   },
   {
@@ -2099,32 +2099,32 @@
    "hit_rate": 1.0
   },
   {
-   "user_id": "736077599457026048",
-   "name": "Johnson",
-   "keeps": 10,
-   "avg_surplus": 45.86,
-   "hit_rate": 0.7
-  },
-  {
    "user_id": "710284244835979264",
    "name": "B-Husk",
    "keeps": 6,
-   "avg_surplus": 45.67,
+   "avg_surplus": 45.52,
    "hit_rate": 0.8333
   },
   {
-   "user_id": "608781531883859968",
-   "name": "Benny G",
+   "user_id": "736077599457026048",
+   "name": "Johnson",
    "keeps": 10,
-   "avg_surplus": 38.67,
-   "hit_rate": 0.6
+   "avg_surplus": 44.93,
+   "hit_rate": 0.7
   },
   {
    "user_id": "736803054736822272",
    "name": "Wicko",
    "keeps": 8,
-   "avg_surplus": 37.4,
+   "avg_surplus": 37.44,
    "hit_rate": 0.75
+  },
+  {
+   "user_id": "608781531883859968",
+   "name": "Benny G",
+   "keeps": 10,
+   "avg_surplus": 37.39,
+   "hit_rate": 0.6
   },
   {
    "user_id": "716698629934481408",
@@ -2134,38 +2134,38 @@
    "hit_rate": 0.8571
   },
   {
-   "user_id": "736740647758938112",
-   "name": "BJ",
-   "keeps": 9,
-   "avg_surplus": 25.14,
-   "hit_rate": 0.6667
-  },
-  {
    "user_id": "736744257179770880",
    "name": "Drobny",
    "keeps": 10,
-   "avg_surplus": 24.46,
+   "avg_surplus": 23.74,
    "hit_rate": 0.6
   },
   {
    "user_id": "735974647736213504",
    "name": "Towsk",
    "keeps": 9,
-   "avg_surplus": 23.98,
+   "avg_surplus": 23.17,
    "hit_rate": 0.8889
+  },
+  {
+   "user_id": "736740647758938112",
+   "name": "BJ",
+   "keeps": 9,
+   "avg_surplus": 22.73,
+   "hit_rate": 0.6667
   },
   {
    "user_id": "737091087440674816",
    "name": "Siri",
    "keeps": 7,
-   "avg_surplus": -1.8,
+   "avg_surplus": 0.29,
    "hit_rate": 0.5714
   },
   {
    "user_id": "865793938542456832",
    "name": "Beaut",
    "keeps": 3,
-   "avg_surplus": -65.87,
+   "avg_surplus": -67.43,
    "hit_rate": 0.0
   }
  ],
