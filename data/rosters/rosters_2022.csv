@@ -107,7 +107,7 @@ season,roster_id,manager,team_name,player_id,player_name,position,nfl_team,slot
 2022,7,KingTowsk,Leeroy Jenkins,6011,Gardner Minshew II,QB,ARI,starter
 2022,7,KingTowsk,Leeroy Jenkins,6790,D'Andre Swift,RB,CHI,starter
 2022,7,KingTowsk,Leeroy Jenkins,6819,Michael Pittman Jr.,WR,PIT,bench
-2022,7,KingTowsk,Leeroy Jenkins,7922,Riley Patterson,K,BAL,starter
+2022,7,KingTowsk,Leeroy Jenkins,7922,Riley Patterson,K,WAS,starter
 2022,7,KingTowsk,Leeroy Jenkins,8122,Zonovan Knight,RB,ARI,bench
 2022,7,KingTowsk,Leeroy Jenkins,8167,Christian Watson,WR,GB,starter
 2022,7,KingTowsk,Leeroy Jenkins,8205,Isiah Pacheco,RB,DET,starter
@@ -119,12 +119,12 @@ season,roster_id,manager,team_name,player_id,player_name,position,nfl_team,slot
 2022,8,TylerWicks,Sick of Gesicki,4089,Gerald Everett,TE,,starter
 2022,8,TylerWicks,Sick of Gesicki,4199,Aaron Jones Sr.,RB,MIN,starter
 2022,8,TylerWicks,Sick of Gesicki,4951,DJ Chark,WR,,bench
-2022,8,TylerWicks,Sick of Gesicki,5230,Michael Badgley,K,,starter
+2022,8,TylerWicks,Sick of Gesicki,5230,Michael Badgley,K,PIT,starter
 2022,8,TylerWicks,Sick of Gesicki,5846,DK Metcalf,WR,PIT,starter
 2022,8,TylerWicks,Sick of Gesicki,5927,Terry McLaurin,WR,WAS,starter
 2022,8,TylerWicks,Sick of Gesicki,5947,Jakobi Meyers,WR,JAX,bench
 2022,8,TylerWicks,Sick of Gesicki,5967,Tony Pollard,RB,TEN,starter
-2022,8,TylerWicks,Sick of Gesicki,6149,Darius Slayton,WR,,bench
+2022,8,TylerWicks,Sick of Gesicki,6149,Darius Slayton,WR,MIN,bench
 2022,8,TylerWicks,Sick of Gesicki,6904,Jalen Hurts,QB,PHI,ir
 2022,8,TylerWicks,Sick of Gesicki,8121,Romeo Doubs,WR,NE,bench
 2022,8,TylerWicks,Sick of Gesicki,BUF,Buffalo Bills,DEF,BUF,starter

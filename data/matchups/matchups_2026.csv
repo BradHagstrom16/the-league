@@ -167,51 +167,11 @@ season,week,roster_id,manager,team_name,points,opponent_roster_id,opponent_manag
 2026,14,10,cc5597,Keeper university,140.51,3,MaxSirianni,146.71,L,False
 2026,14,11,Jacktaco98,Young Stroud boys,138.09,2,Erjohnson14,109.74,W,False
 2026,14,12,akepple9,Project Skrilla ,153.56,8,TylerWicks,157.99,L,False
-2026,15,1,bgreenblatt,Tuten & The Blowfish,0,11,Jacktaco98,0,T,True
-2026,15,2,Erjohnson14,McJohnsons Johnson,0,5,charliekaufmann,0,T,True
-2026,15,3,MaxSirianni,Maye you CeeDeez Nuts,0,12,akepple9,0,T,True
-2026,15,4,jdrobny,Stick em up,0,7,KingTowsk,0,T,True
-2026,15,5,charliekaufmann,Clownin’ Around,0,2,Erjohnson14,0,T,True
-2026,15,6,JSanDusky69,The Stanky Knee,0,10,cc5597,0,T,True
-2026,15,7,KingTowsk,FireBlashill FireDavidson,0,4,jdrobny,0,T,True
-2026,15,8,TylerWicks,Don’t Stop Bo-lievin’,0,9,brockhusk,0,T,True
-2026,15,9,brockhusk,Just End The Season,0,8,TylerWicks,0,T,True
-2026,15,10,cc5597,Keeper university,0,6,JSanDusky69,0,T,True
-2026,15,11,Jacktaco98,Young Stroud boys,0,1,bgreenblatt,0,T,True
-2026,15,12,akepple9,Project Skrilla ,0,3,MaxSirianni,0,T,True
-2026,16,1,bgreenblatt,Tuten & The Blowfish,0,5,charliekaufmann,0,T,True
-2026,16,2,Erjohnson14,McJohnsons Johnson,0,4,jdrobny,0,T,True
-2026,16,3,MaxSirianni,Maye you CeeDeez Nuts,0,6,JSanDusky69,0,T,True
-2026,16,4,jdrobny,Stick em up,0,2,Erjohnson14,0,T,True
-2026,16,5,charliekaufmann,Clownin’ Around,0,1,bgreenblatt,0,T,True
-2026,16,6,JSanDusky69,The Stanky Knee,0,3,MaxSirianni,0,T,True
-2026,16,7,KingTowsk,FireBlashill FireDavidson,0,10,cc5597,0,T,True
-2026,16,8,TylerWicks,Don’t Stop Bo-lievin’,0,11,Jacktaco98,0,T,True
-2026,16,9,brockhusk,Just End The Season,0,12,akepple9,0,T,True
-2026,16,10,cc5597,Keeper university,0,7,KingTowsk,0,T,True
-2026,16,11,Jacktaco98,Young Stroud boys,0,8,TylerWicks,0,T,True
-2026,16,12,akepple9,Project Skrilla ,0,9,brockhusk,0,T,True
-2026,17,1,bgreenblatt,Tuten & The Blowfish,0,4,jdrobny,0,T,True
-2026,17,2,Erjohnson14,McJohnsons Johnson,0,10,cc5597,0,T,True
-2026,17,3,MaxSirianni,Maye you CeeDeez Nuts,0,9,brockhusk,0,T,True
-2026,17,4,jdrobny,Stick em up,0,1,bgreenblatt,0,T,True
-2026,17,5,charliekaufmann,Clownin’ Around,0,8,TylerWicks,0,T,True
-2026,17,6,JSanDusky69,The Stanky Knee,0,7,KingTowsk,0,T,True
-2026,17,7,KingTowsk,FireBlashill FireDavidson,0,6,JSanDusky69,0,T,True
-2026,17,8,TylerWicks,Don’t Stop Bo-lievin’,0,5,charliekaufmann,0,T,True
-2026,17,9,brockhusk,Just End The Season,0,3,MaxSirianni,0,T,True
-2026,17,10,cc5597,Keeper university,0,2,Erjohnson14,0,T,True
-2026,17,11,Jacktaco98,Young Stroud boys,0,12,akepple9,0,T,True
-2026,17,12,akepple9,Project Skrilla ,0,11,Jacktaco98,0,T,True
-2026,18,1,bgreenblatt,Tuten & The Blowfish,0,10,cc5597,0,T,True
-2026,18,2,Erjohnson14,McJohnsons Johnson,0,6,JSanDusky69,0,T,True
-2026,18,3,MaxSirianni,Maye you CeeDeez Nuts,0,7,KingTowsk,0,T,True
-2026,18,4,jdrobny,Stick em up,0,8,TylerWicks,0,T,True
-2026,18,5,charliekaufmann,Clownin’ Around,0,12,akepple9,0,T,True
-2026,18,6,JSanDusky69,The Stanky Knee,0,2,Erjohnson14,0,T,True
-2026,18,7,KingTowsk,FireBlashill FireDavidson,0,3,MaxSirianni,0,T,True
-2026,18,8,TylerWicks,Don’t Stop Bo-lievin’,0,4,jdrobny,0,T,True
-2026,18,9,brockhusk,Just End The Season,0,11,Jacktaco98,0,T,True
-2026,18,10,cc5597,Keeper university,0,1,bgreenblatt,0,T,True
-2026,18,11,Jacktaco98,Young Stroud boys,0,9,brockhusk,0,T,True
-2026,18,12,akepple9,Project Skrilla ,0,5,charliekaufmann,0,T,True
+2026,15,1,bgreenblatt,Tuten & The Blowfish,124.4,5,charliekaufmann,158.81,L,True
+2026,15,2,Erjohnson14,McJohnsons Johnson,110.86,6,JSanDusky69,145.92,L,True
+2026,15,3,MaxSirianni,Maye you CeeDeez Nuts,135.49,9,brockhusk,122.77,W,True
+2026,15,4,jdrobny,Stick em up,141.19,7,KingTowsk,164.9,L,True
+2026,15,5,charliekaufmann,Clownin’ Around,158.81,1,bgreenblatt,124.4,W,True
+2026,15,6,JSanDusky69,The Stanky Knee,145.92,2,Erjohnson14,110.86,W,True
+2026,15,7,KingTowsk,FireBlashill FireDavidson,164.9,4,jdrobny,141.19,W,True
+2026,15,9,brockhusk,Just End The Season,122.77,3,MaxSirianni,135.49,L,True
