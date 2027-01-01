@@ -106,7 +106,7 @@ season,roster_id,manager,team_name,player_id,player_name,position,nfl_team,slot
 2023,7,KingTowsk,Leeroy Jenkins,7526,Jaylen Waddle,WR,DEN,ir
 2023,7,KingTowsk,Leeroy Jenkins,7588,Javonte Williams,RB,DAL,starter
 2023,7,KingTowsk,Leeroy Jenkins,8139,Zamir White,RB,NO,bench
-2023,7,KingTowsk,Leeroy Jenkins,8143,Jerome Ford,RB,ARI,bench
+2023,7,KingTowsk,Leeroy Jenkins,8143,Jerome Ford,RB,,bench
 2023,7,KingTowsk,Leeroy Jenkins,9226,De'Von Achane,RB,MIA,starter
 2023,7,KingTowsk,Leeroy Jenkins,9486,Dontayvion Wicks,WR,PHI,bench
 2023,7,KingTowsk,Leeroy Jenkins,9488,Jaxon Smith-Njigba,WR,SEA,bench

@@ -187,3 +187,11 @@ season,week,roster_id,manager,team_name,points,opponent_roster_id,opponent_manag
 2026,16,10,cc5597,Keeper university,118.33,4,jdrobny,81.69,W,True
 2026,16,11,Jacktaco98,Young Stroud boys,123.89,5,charliekaufmann,128.52,L,True
 2026,16,12,akepple9,Project Skrilla ,140.5,9,brockhusk,91.76,W,True
+2026,17,4,jdrobny,Stick em up,0,9,brockhusk,64.0,L,True
+2026,17,5,charliekaufmann,Clownin’ Around,59.3,8,TylerWicks,0,W,True
+2026,17,6,JSanDusky69,The Stanky Knee,0,11,Jacktaco98,18.1,L,True
+2026,17,8,TylerWicks,Don’t Stop Bo-lievin’,0,5,charliekaufmann,59.3,L,True
+2026,17,9,brockhusk,Just End The Season,64.0,4,jdrobny,0,W,True
+2026,17,10,cc5597,Keeper university,13.0,12,akepple9,0,W,True
+2026,17,11,Jacktaco98,Young Stroud boys,18.1,6,JSanDusky69,0,W,True
+2026,17,12,akepple9,Project Skrilla ,0,10,cc5597,13.0,L,True

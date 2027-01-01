@@ -1025,6 +1025,13 @@ season,transaction_id,week,type,status,created_ms,created_date,roster_id,manager
 2026,1438915153880965120,15,waiver,failed,1797426615738,2026-12-16,2,Erjohnson14,add,9506,Sean Tucker,RB,24
 2026,1438914917775183872,15,waiver,failed,1797426559445,2026-12-16,4,jdrobny,add,9506,Sean Tucker,RB,15
 2026,1438914256958394368,15,free_agent,complete,1797426401895,2026-12-16,2,Erjohnson14,drop,11729,Sione Vaki,RB,
+2026,1443796717198659592,16,waiver,complete,1798590471128,2026-12-29,6,JSanDusky69,add,11655,Tyrone Tracy Jr.,RB,0
+2026,1443796717198659592,16,waiver,complete,1798590471128,2026-12-29,6,JSanDusky69,drop,2133,Davante Adams,WR,
+2026,1443796636810637312,16,waiver,failed,1798590451962,2026-12-29,6,JSanDusky69,add,13289,Drew Allar,QB,0
+2026,1443796618976440320,16,waiver,complete,1798590447709,2026-12-29,6,JSanDusky69,add,2306,Jameis Winston,QB,0
+2026,1443796554107326464,16,free_agent,complete,1798590432244,2026-12-29,6,JSanDusky69,drop,12511,Will Howard,QB,
+2026,1443701556053565440,16,waiver,complete,1798567782942,2026-12-29,5,charliekaufmann,add,BUF,Buffalo Bills,DEF,10
+2026,1443701556053565440,16,waiver,complete,1798567782942,2026-12-29,5,charliekaufmann,drop,NO,New Orleans Saints,DEF,
 2026,1443682913995485184,16,free_agent,complete,1798563338329,2026-12-29,1,bgreenblatt,drop,11565,J.J. McCarthy,QB,
 2026,1442681792803921920,16,waiver,complete,1798324652437,2026-12-26,12,akepple9,add,11539,Jake Bates,K,7
 2026,1442681792803921920,16,waiver,complete,1798324652437,2026-12-26,12,akepple9,drop,13968,Drew Stevens,K,
@@ -1056,3 +1063,20 @@ season,transaction_id,week,type,status,created_ms,created_date,roster_id,manager
 2026,1441507613194858496,16,waiver,complete,1798044706204,2026-12-23,6,JSanDusky69,drop,9754,Quentin Johnston,WR,
 2026,1441502081222447104,16,free_agent,complete,1798043387278,2026-12-23,11,Jacktaco98,drop,10229,Rashee Rice,WR,
 2026,1441466364102447104,16,free_agent,complete,1798034871653,2026-12-23,8,TylerWicks,drop,2505,Darren Waller,TE,
+2026,1444544928074960896,17,free_agent,complete,1798768858501,2026-12-31,10,cc5597,add,NO,New Orleans Saints,DEF,
+2026,1444544928074960896,17,free_agent,complete,1798768858501,2026-12-31,10,cc5597,drop,LAC,Los Angeles Chargers,DEF,
+2026,1444507698874826752,17,free_agent,complete,1798759982369,2026-12-31,5,charliekaufmann,add,13414,Kaelon Black,RB,
+2026,1444507698874826752,17,free_agent,complete,1798759982369,2026-12-31,5,charliekaufmann,drop,9225,Tank Bigsby,RB,
+2026,1444492472947331072,17,free_agent,complete,1798756352224,2026-12-31,10,cc5597,add,13289,Drew Allar,QB,
+2026,1444492472947331072,17,free_agent,complete,1798756352224,2026-12-31,10,cc5597,drop,9230,Tanner McKee,QB,
+2026,1444410750884913152,17,free_agent,complete,1798736868167,2026-12-31,9,brockhusk,add,4144,Jonnu Smith,TE,
+2026,1444410750884913152,17,free_agent,complete,1798736868167,2026-12-31,9,brockhusk,drop,5001,Dalton Schultz,TE,
+2026,1444404225034428416,17,free_agent,complete,1798735312283,2026-12-31,1,bgreenblatt,drop,4018,Joe Mixon,RB,
+2026,1444404209100296192,17,free_agent,complete,1798735308484,2026-12-31,1,bgreenblatt,drop,13317,Ted Hurst III,WR,
+2026,1444056103666073600,17,waiver,complete,1798652313680,2026-12-30,4,jdrobny,add,1264,Justin Tucker,K,0
+2026,1444056103666073600,17,waiver,complete,1798652313680,2026-12-30,4,jdrobny,drop,2020,Cairo Santos,K,
+2026,1444055903606169600,17,waiver,complete,1798652265983,2026-12-30,4,jdrobny,add,LV,Las Vegas Raiders,DEF,13
+2026,1444055844298719232,17,free_agent,complete,1798652251842,2026-12-30,4,jdrobny,drop,BAL,Baltimore Ravens,DEF,
+2026,1444055812044517376,17,free_agent,complete,1798652244153,2026-12-30,4,jdrobny,drop,6130,Devin Singletary,RB,
+2026,1444050995318370304,17,waiver,complete,1798651095756,2026-12-30,9,brockhusk,add,DEN,Denver Broncos,DEF,0
+2026,1444050995318370304,17,waiver,complete,1798651095756,2026-12-30,9,brockhusk,drop,WAS,Washington Commanders,DEF,
